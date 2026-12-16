@@ -2,6 +2,10 @@
 
 **An HBC-enabled wearable sensor network with deep learning for recognizing repetitive upper-limb behaviors, developed under the SPARK initiative**
 
+<p align="center">
+  <img src="spark-concept.png" alt="Repetitive Behavior Monitoring for Autism" width="60%">
+</p>
+
 ## Problem
 
 Repetitive upper-limb behaviors such as hand flapping, arm flapping, hair twisting, and mouthing are important markers for ASD assessment and for tracking intervention, but they are difficult to quantify objectively in everyday settings. Wearable inertial sensors allow continuous observation, yet multi-sensor systems in which every node carries its own radio consume substantial power, suffer interference in congested bands (such as 2.4 GHz) and body shadowing between nodes, and require bulky devices that children with sensory sensitivities may not tolerate over long periods. Camera-based methods, in turn, depend on controlled environments and can alter natural behavior.
@@ -48,19 +52,15 @@ Traditional classifiers (SVM, random forest, k-NN, logistic regression, XGBoost)
 
 For more details, read the [published manuscript](https://doi.org/10.1109/JSEN.2026.3705190).
 
-## Images and Videos
-
-![](spark-concept.png) 
-[![News coverage of the autism-monitoring wearable](https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg)](https://youtu.be/LXMD1U1E-R4) *News coverage of the project (YouTube).*
 
 ## Publication
 
 R. Kumar, A. Ali, and A. M. Eltawil, "[Stereotypic repetitive behavior monitoring using human body communication](https://doi.org/10.1109/JSEN.2026.3705190)," *IEEE Sensors Journal*, vol. 26, no. 16, pp. 24802–24817, 2026. Open access via the DOI link.
 
 ## Related Links
-
 - [Arabic-language news coverage of the autism-monitoring wearable](https://youtu.be/LXMD1U1E-R4) — video, YouTube
 - [Al Arabiya report](https://x.com/AlArabiya_KSA/status/1983933393113886947?s=48&t=RN8wYiZhsAydIlkknxtH6Q) — post on X
+  [![News coverage of the autism-monitoring wearable](https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg)](https://youtu.be/LXMD1U1E-R4) *News coverage of the project (YouTube).*
 
 ## Team
 
