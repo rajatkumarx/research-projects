@@ -1,6 +1,6 @@
 # Repetitive Behavior Monitoring for Autism
 
-**An HBC-enabled wearable sensor network with deep learning for recognizing repetitive upper-limb behaviors**
+**An HBC-enabled wearable sensor network with deep learning for recognizing repetitive upper-limb behaviors, developed under the SPARK initiative**
 
 ## Problem
 
@@ -50,12 +50,8 @@ For more details, read the [published manuscript](https://doi.org/10.1109/JSEN.2
 
 ## Images and Videos
 
-<!-- Add your own photos and videos here (not figures reproduced from the paper).
-     Image:   ![Short description](images/file-name.png)  then a caption line: *Caption text.*
-     Video:   [![Video title](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/VIDEO_ID) -->
-[![News coverage of the autism-monitoring wearable](https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg)](https://youtu.be/LXMD1U1E-R4)
-
-*News coverage of the project (YouTube). Further photos and demonstration videos will be added here.*
+![](spark-concept.png) 
+[![News coverage of the autism-monitoring wearable](https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg)](https://youtu.be/LXMD1U1E-R4) *News coverage of the project (YouTube).*
 
 ## Publication
 
