@@ -53,14 +53,13 @@ For more details, read the [published manuscript](https://doi.org/10.1016/j.rine
 
 ![BioContact Assurance System](bcas-concept.png)
 
-*BioContact Assurance System.*
-
 ## Publication
 
 R. Kumar, A. Ali, A. Celik, and A. M. Eltawil, "[Real-time BioContact assurance and status monitoring using human body communication](https://doi.org/10.1016/j.rineng.2025.108456)," *Results in Engineering*, vol. 29, 108456, 2026. Open access via the DOI link.
 
 ## Related Links
 
+- [Self-aware biosensors boost digital health monitoring](https://www.kaust.edu.sa/en/news/self-aware-biosensors-boost-digital-health-monitoring) — KAUST News
 - [News release on the contact-assurance system](https://www.eurekalert.org/news-releases/1118328) — EurekAlert!
 
 ## Team
