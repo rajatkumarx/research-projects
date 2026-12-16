@@ -1,0 +1,120 @@
+/* Research Projects — site styles
+   Page width suits 15–16 inch laptop screens (content up to 1280 px). */
+
+:root {
+  --text: #1f2328;
+  --muted: #57606a;
+  --title: #0b2545;      /* page title (h1) */
+  --heading: #1d4ed8;    /* section headings (h2) */
+  --subheading: #0f766e; /* subheadings (h3) */
+  --link: #1d4ed8;
+  --border: #d0d7de;
+  --soft: #f6f8fa;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.container {
+  width: 90%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Top bar */
+.site-header {
+  background: var(--title);
+  padding: 14px 0;
+}
+.site-title {
+  color: #ffffff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.site-title:hover { text-decoration: underline; }
+
+.content { padding: 36px 0 64px; }
+
+/* Headings: each level has its own colour */
+h1 {
+  color: var(--title);
+  font-size: 2.1rem;
+  line-height: 1.25;
+  margin: 0 0 0.4em;
+}
+h2 {
+  color: var(--heading);
+  font-size: 1.5rem;
+  margin: 2em 0 0.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid var(--heading);
+}
+h3 {
+  color: var(--subheading);
+  font-size: 1.2rem;
+  margin: 1.5em 0 0.5em;
+}
+h4 { color: var(--muted); }
+
+/* One-line description under the title */
+h1 + p strong { color: var(--muted); font-weight: 600; }
+
+p, ul, ol, table { margin: 0 0 1em; }
+li { margin: 0.25em 0; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0.5em 0;
+}
+img + em, p > em:only-child { color: var(--muted); }
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--soft); color: var(--title); }
+tr:nth-child(even) td { background: #fbfcfd; }
+
+code {
+  background: var(--soft);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 2.5em 0 1em;
+}
+
+/* Small screens */
+@media (max-width: 700px) {
+  html { font-size: 16px; }
+  .container { width: 92%; }
+  h1 { font-size: 1.7rem; }
+}

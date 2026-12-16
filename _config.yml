@@ -1,0 +1,10 @@
+title: Research Projects
+description: Detailed research project pages
+lang: en-US
+
+# Use the site's own layout (_layouts/default.html) for every page
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
