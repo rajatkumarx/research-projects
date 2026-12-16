@@ -52,15 +52,24 @@ Traditional classifiers (SVM, random forest, k-NN, logistic regression, XGBoost)
 
 For more details, read the [published manuscript](https://doi.org/10.1109/JSEN.2026.3705190).
 
-[![News coverage of the autism-monitoring wearable](https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg)](https://youtu.be/LXMD1U1E-R4) *News coverage of the project (YouTube).*
+
 
 ## Publication
 
 R. Kumar, A. Ali, and A. M. Eltawil, "[Stereotypic repetitive behavior monitoring using human body communication](https://doi.org/10.1109/JSEN.2026.3705190)," *IEEE Sensors Journal*, vol. 26, no. 16, pp. 24802–24817, 2026. Open access via the DOI link.
 
 ## Related Links
-- [Al Arabiya report](https://x.com/AlArabiya_KSA/status/1983933393113886947?s=48&t=RN8wYiZhsAydIlkknxtH6Q) — post on X
 - [Dataset: Stereotypic Repetitive Behavior Monitoring Using Human Body Communication](https://www.researchgate.net/publication/413611345_Dataset_-_Stereotypic_Repetitive_Behavior_Monitoring_Using_Human_Body_Communication) — wrist-motion dataset for the project, ResearchGate
+- [Al Arabiya report](https://x.com/AlArabiya_KSA/status/1983933393113886947?s=48&t=RN8wYiZhsAydIlkknxtH6Q) — post on X
+- [Arabic-language news coverage of the autism-monitoring wearable](https://youtu.be/LXMD1U1E-R4) — video, YouTube
+  
+<p align="center">
+  <a href="https://youtu.be/LXMD1U1E-R4">
+    <img src="https://img.youtube.com/vi/LXMD1U1E-R4/hqdefault.jpg" alt="News coverage of the autism-monitoring wearable" width="560" style="display:inline-block">
+  </a>
+  <br>
+  <em>News coverage of the project (YouTube).</em>
+</p>
 
 ## Team
 
