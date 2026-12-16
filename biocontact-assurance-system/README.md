@@ -2,6 +2,8 @@
 
 **Real-time electrode–skin contact monitoring using common-ground human body communication**
 
+![](bcas-concept.png)
+
 ## Problem
 
 Biopotential recordings such as ECG, EEG, and EMG are only as reliable as the electrode–skin interface, yet contact quality changes continuously in wearable use as the body moves, the skin dries or sweats, and electrodes age. Conventional DC and AC lead-off detection compares a voltage or impedance against a fixed threshold. This reduces contact quality to a binary connected or disconnected decision, cannot recognize partially detached electrodes, is susceptible to motion artifacts and environmental noise, and relies on bias resistors or current sources that add noise and baseline shifts.
