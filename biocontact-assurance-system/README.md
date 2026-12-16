@@ -2,15 +2,13 @@
 
 **Real-time electrode–skin contact monitoring using common-ground human body communication**
 
-![](bcas-concept.png)
-
 ## Problem
 
 Biopotential recordings such as ECG, EEG, and EMG are only as reliable as the electrode–skin interface, yet contact quality changes continuously in wearable use as the body moves, the skin dries or sweats, and electrodes age. Conventional DC and AC lead-off detection compares a voltage or impedance against a fixed threshold. This reduces contact quality to a binary connected or disconnected decision, cannot recognize partially detached electrodes, is susceptible to motion artifacts and environmental noise, and relies on bias resistors or current sources that add noise and baseline shifts.
 
 ## Approach
 
-### Common-ground HBC
+### Common-ground human body communication (HBC)
 
 HBC can be implemented with capacitive, galvanic, or magnetic coupling. For contact monitoring, BCAS uses a simplified **common-ground HBC (CG-HBC)** scheme in which the transmitter and receiver share a ground on the same device. This removes the complex analog front end normally needed in HBC receivers and allows direct digital (raw-baseband) transmission through tissue.
 
@@ -53,7 +51,7 @@ For more details, read the [published manuscript](https://doi.org/10.1016/j.rine
 
 ## Images and Videos
 
-![BioContact Assurance System](images/bcas-system.png)
+![BioContact Assurance System](bcas-concept.png)
 
 *BioContact Assurance System.*
 
