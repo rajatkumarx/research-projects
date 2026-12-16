@@ -30,21 +30,7 @@ body {
   margin: 0 auto;
 }
 
-/* Top bar */
-.site-header {
-  background: var(--title);
-  padding: 14px 0;
-}
-.site-title {
-  color: #ffffff;
-  font-size: 1.15rem;
-  font-weight: 600;
-  text-decoration: none;
-  letter-spacing: 0.02em;
-}
-.site-title:hover { text-decoration: underline; }
-
-.content { padding: 36px 0 64px; }
+.content { padding: 48px 0 64px; }
 
 /* Headings: each level has its own colour */
 h1 {
