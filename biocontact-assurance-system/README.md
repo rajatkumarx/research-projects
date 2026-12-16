@@ -2,6 +2,10 @@
 
 **Real-time electrode–skin contact monitoring using common-ground human body communication**
 
+<p align="center">
+  <img src="bcas-concept.png" alt="BioContact Assurance System" width="60%">
+</p>
+
 ## Problem
 
 Biopotential recordings such as ECG, EEG, and EMG are only as reliable as the electrode–skin interface, yet contact quality changes continuously in wearable use as the body moves, the skin dries or sweats, and electrodes age. Conventional DC and AC lead-off detection compares a voltage or impedance against a fixed threshold. This reduces contact quality to a binary connected or disconnected decision, cannot recognize partially detached electrodes, is susceptible to motion artifacts and environmental noise, and relies on bias resistors or current sources that add noise and baseline shifts.
@@ -48,10 +52,6 @@ Tuning *M* and *K* lets clinicians trade sensitivity against alert burden. For m
 - **Sensitivity to degraded contact:** with one deliberately degraded electrode, BCAS classified more than 98% of iterations as loose and the rest as intermittent, while the AC and DC lead-off methods tested classified all of them as connected.
 
 For more details, read the [published manuscript](https://doi.org/10.1016/j.rineng.2025.108456).
-
-## Images and Videos
-
-![BioContact Assurance System](bcas-concept.png)
 
 ## Publication
 
