@@ -1,4 +1,4 @@
-# BioContact Assurance System (BCAS)
+# BioContact Assurance System
 
 **Real-time electrode–skin contact monitoring using common-ground human body communication**
 
