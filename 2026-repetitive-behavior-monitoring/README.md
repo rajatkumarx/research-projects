@@ -60,7 +60,7 @@ For more details, see the publications below.
 
 ## Related Links
 
-- [Dataset: Stereotypic Repetitive Behavior Monitoring Using Human Body Communication](https://www.researchgate.net/publication/413611345_Dataset_-_Stereotypic_Repetitive_Behavior_Monitoring_Using_Human_Body_Communication) — wrist-motion dataset for the project, ResearchGate
+- [Dataset: Stereotypic Repetitive Behavior Monitoring Using Human Body Communication](https://github.com/rajatkumarx/autism-research-project-SPARK) — wrist-motion dataset for the project, GitHub
 - [Al Arabiya report](https://x.com/AlArabiya_KSA/status/1983933393113886947?s=48&t=RN8wYiZhsAydIlkknxtH6Q) — post on X
 - [Arabic-language news coverage of the autism-monitoring wearable](https://youtu.be/LXMD1U1E-R4) — video, YouTube
 
