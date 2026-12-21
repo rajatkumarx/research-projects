@@ -94,6 +94,12 @@
       vertical-align: top;
     }
     th { background: var(--soft); color: var(--title); }
+
+    /* Home page project table: narrower Project column, Year kept on one line */
+    table:has(td:first-child > a) th:first-child,
+    table:has(td:first-child > a) td:first-child { width: 24%; }
+    table:has(td:first-child > a) th:last-child,
+    table:has(td:first-child > a) td:last-child { width: 1%; white-space: nowrap; }
     tr:nth-child(even) td { background: #fbfcfd; }
 
     code {
