@@ -1,6 +1,3 @@
-[← All project pages](../)
----
-
 # Spintronic Hardware Trojans
 
 **Stealthy hardware Trojans built from magnetic tunnel junctions (MTJs) that hide inside integrated circuits and are triggered from outside the chip by a magnetic field or temperature**
