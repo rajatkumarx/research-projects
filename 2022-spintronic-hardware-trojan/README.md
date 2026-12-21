@@ -1,3 +1,6 @@
+[← All project pages](../)
+---
+
 # Spintronic Hardware Trojans
 
 **Stealthy hardware Trojans built from magnetic tunnel junctions (MTJs) that hide inside integrated circuits and are triggered from outside the chip by a magnetic field or temperature**
@@ -51,7 +54,7 @@ For more details, see the publications below.
 
 <!-- One numbered line per publication. To add another, copy a line and paste it below the last one. -->
 1. R. Kumar, D. Divyanshu, D. Khan, S. Amara, and Y. Massoud, "[Spin orbit torque-assisted magnetic tunnel junction-based hardware Trojan](https://doi.org/10.3390/electronics11111753)," *Electronics*, vol. 11, no. 11, 1753, 2022. Open access via the DOI link.
-2. R. Kumar, D. Divyanshu, D. Khan, S. Amara, and Y. Massoud, "[Modeling of sneaky hardware Trojan using spin-orbit torque assisted magnetic tunnel junction for high speed digital circuits](https://doi.org/10.1109/APCCAS55924.2022.10090353)," in *Proc. IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)*, 2022.
+2. R. Kumar, D. Divyanshu, D. Khan, S. Amara, and Y. Massoud, "[Modeling of sneaky hardware Trojan using spin-orbit torque assisted magnetic tunnel junction for high speed digital circuits](https://doi.org/10.1109/APCCAS55924.2022.10090353)," in *Proc. IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)*, China, 2022.
 3. R. Kumar, D. Divyanshu, D. Khan, S. Amara, and Y. Massoud, "[Magnetic tunnel junction injection as a hardware Trojan in an inverter chain](https://doi.org/10.1109/NANO58406.2023.10231208)," in *Proc. IEEE 23rd International Conference on Nanotechnology (NANO)*, Jeju, Korea, 2023.
 
 ---
