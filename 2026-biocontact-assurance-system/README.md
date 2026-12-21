@@ -3,6 +3,7 @@
 **The BioContact Assurance System (BCAS) monitors electrode–skin contact in real time using common-ground human body communication (HBC)**
 
 <p align="center">
+  <sub><span style="color:#b8b8b8">Image © Rajat Kumar · GitHub @rajatkumarx</span></sub><br>
   <img src="bcas-concept.png" alt="BioContact Assurance System" width="60%">
 </p>
 

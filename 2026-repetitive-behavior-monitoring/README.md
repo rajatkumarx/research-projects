@@ -3,6 +3,7 @@
 **A wearable sensor network that uses human body communication (HBC) and deep learning to recognize repetitive upper-limb behaviors, developed under the SPARK initiative**
 
 <p align="center">
+  <sub><span style="color:#b8b8b8">Image © Rajat Kumar · GitHub @rajatkumarx</span></sub><br>
   <img src="spark-concept.png" alt="Repetitive Behavior Monitoring for Autism" width="60%">
 </p>
 
